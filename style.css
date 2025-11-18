@@ -1,0 +1,109 @@
+@font-face {
+    font-family: 'Francois One';
+    src: url('fonts/FrancoisOne-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('fonts/PTSans-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'PT Sans';
+    src: url('fonts/PTSans-Bold.ttf') format('truetype');
+    font-weight: 700;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f8f8f8;
+    font-family: 'PT Sans', sans-serif;
+    color: #000;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #f8f8f8;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+.header-img {
+    width: 1200px;
+    height: 54px;
+    object-fit: contain;
+}
+
+.wrapper {
+    width: 1440px;
+    margin: 150px auto 60px;
+    display: flex;
+    gap: 120px;
+}
+
+.sidebar {
+    width: 240px;
+    position: sticky;
+    top: 120px;
+}
+
+.sidebar-item {
+    font-family: 'Francois One';
+    font-size: 22px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.content-bg {
+    background-image: url("images/bg-picture.png");
+    background-repeat: no-repeat;
+    background-size: 760px;
+    background-position: top center;
+    padding-top: 20px;
+    width: 100%;
+}
+
+.content {
+    width: 780px;
+}
+
+.chapter {
+    margin-bottom: 60px;
+}
+
+.chapter-title {
+    font-family: 'Francois One';
+    font-size: 24px;
+    text-transform: uppercase;
+    position: relative;
+    margin-top: 60px; 
+}
+
+.chapter-title::before {
+    content: "";
+    position: absolute;
+    top: -25px;          
+    left: 0;
+    width: 100px;       
+    height: 8px;         
+    background: #000;
+}
+
+p {
+    font-size: 20px;
+    line-height: 32px;
+}
+
+code {
+    background: #e0e0e0;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
